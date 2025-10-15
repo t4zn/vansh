@@ -17,8 +17,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "YUG AI",
-  description: "Advanced AI assistant powered by YUG AI"
+  title: "Vansh AI",
+  description: "Advanced AI assistant powered by Vansh AI"
 };
 
 export const viewport = {

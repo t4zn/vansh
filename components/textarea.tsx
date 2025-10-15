@@ -158,7 +158,7 @@ export const Textarea = ({
         </div>
       )}
       <ShadcnTextarea
-        className="resize-none w-full rounded-2xl pr-12 pt-4 pb-16 bg-white/60 backdrop-blur-sm border-gray-300/80 focus-visible:border-gray-400/80 placeholder:text-gray-500/80 text-gray-900 shadow-lg max-h-32 overflow-y-auto"
+        className="resize-none w-full rounded-2xl pr-12 pt-4 pb-16 bg-black/80 backdrop-blur-sm border-gray-600/80 focus-visible:border-gray-500/80 placeholder:text-gray-400/80 text-white shadow-lg max-h-32 overflow-y-auto"
         value={input}
         autoFocus
         placeholder={"Send a message..."}
